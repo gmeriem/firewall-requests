@@ -1,10 +1,10 @@
 id: REQ-0002
 team: legacy
 description: Old admin access to a server
-source: 0.0.0.0/0
+source: 0.0.0.0/28
 destination: 10.20.0.5
 protocol: tcp
-ports: [23]
+ports: [22]
 created: 2026-11-16
 expires: 2026-12-16
-justification: Remote administration
+justification: Remote administration over SSH from the admin subnet
