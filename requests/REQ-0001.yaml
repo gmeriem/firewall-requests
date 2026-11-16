@@ -1,0 +1,12 @@
+id: REQ-0001
+team: dev
+description: Web application to PostgreSQL
+source: 10.10.0.6
+destination: 10.20.0.5
+protocol: tcp
+ports: [5432]
+created: 2026-11-16
+expires: 2026-12-16
+justification: Needed for data requests
+
+
