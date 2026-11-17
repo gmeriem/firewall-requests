@@ -1,0 +1,10 @@
+id: REQ-0100
+team: integration-test
+description: Client zone reaches the HTTPS service of the test server
+source: 10.10.0.0/24
+destination: 10.20.0.10
+protocol: tcp
+ports: [443]
+created: 2026-11-17
+expires: 2027-01-15
+justification: Integration test of the generated firewall rules
